@@ -1,6 +1,6 @@
 {
-  "dataVersion": "kanjidic2-2026-11-09+unihan-18.0.0",
-  "sources": {"kanjidic2":"2026-11-09 (jmdict-simplified 3.6.2+20261109214828)","unihan":"18.0.0"},
+  "dataVersion": "kanjidic2-2026-11-30+unihan-18.0.0",
+  "sources": {"kanjidic2":"2026-11-30 (jmdict-simplified 3.6.2+20261201004531)","unihan":"18.0.0"},
   "kanji": {
     "亜": {"on":["ア"],"kun":[{"reading":"つぐ","stem":"つ","okurigana":"ぐ"}],"koReading":["아"],"ko":{"forms":["亞"],"diff":"form","basis":"old"},"oldForms":["亞"],"meaningsEn":["Asia","rank next","come after","-ous"],"grade":8,"jlptOld":1,"strokes":[7],"freq":1509},
     "哀": {"on":["アイ"],"kun":[{"reading":"あわれ","stem":"あわ","okurigana":"れ"},{"reading":"あわれむ","stem":"あわ","okurigana":"れむ"},{"reading":"かなしい","stem":"かな","okurigana":"しい"}],"koReading":["애"],"ko":{"forms":["哀"],"diff":"same","basis":"self"},"oldForms":[],"meaningsEn":["pathetic","grief","sorrow","pathos","pity","sympathize"],"grade":8,"jlptOld":1,"strokes":[9],"freq":1715},
